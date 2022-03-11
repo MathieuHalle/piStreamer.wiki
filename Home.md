@@ -1,4 +1,4 @@
-Automatic Twitch Streaming
+# Raspberry Pi Automatic Twitch Streaming
 
 This [project](https://www.cacouletu.com) is a camera placed on a three in our Sugar Shack that displays sap dripping in a collection bucket. We keep the feed running 24/7 for as long as the sugar season continues(2 to 4 weeks).
 
@@ -10,4 +10,15 @@ This project is built with a Raspberry Pi 4 Model B and a USB webcam. It could a
 
 Since we now have upload bandwidth to spare (fiber optic internet installed over winter), we might broadcast other nice things in the forest - lost of deers walking around. 
 
-Pull Requests inquieries
+Pull Requests inquieries welcome •ᴗ• 
+
+## The setup
+
+![The box](https://www.cacouletu.com/assets/img/box/IMG_0765.jpg)
+
+![Raspberry Pi](https://www.cacouletu.com/assets/img/box/IMG_0766.jpg)
+
+![Webcam and lights ](https://www.cacouletu.com/assets/img/box/IMG_0768.jpg)
+
+
+
